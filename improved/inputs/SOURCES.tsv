@@ -1,0 +1,7 @@
+file	address	fetched_utc	bytes	sha256
+onet30_task_statements.txt	https://www.onetcenter.org/dl_files/database/db_30_0_text/Task%20Statements.txt	2026-12-18	2762060	663d8e7f0d85515160a9ce43a76a50b6932c9f4173d12e408348f8246d3c8cad
+onet30_task_ratings.txt	https://www.onetcenter.org/dl_files/database/db_30_0_text/Task%20Ratings.txt	2026-12-18	11915292	01e9812b38cbdeaa7e18f6a4b8f016e94b2ecc59e833f3cbab75fbbf07e42f7b
+full_labelset.tsv	https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/full_labelset.tsv	2026-12-18	3893248	094378905e1f3349e50a9a83dc69643a2ef227954d611c8316a46da08cb3d8de
+occ_level.csv	https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/occ_level.csv	2026-12-18	126022	40c74f53de40aec91c0017d80690cbba915f83a8bb414bcf2f884692f1749acb
+onet30_occupation_data.txt	https://www.onetcenter.org/dl_files/database/db_30_0_text/Occupation%20Data.txt	2026-12-18	265794	63e6029d3d30ff5c7cf39b5304a733b77a409e01c65ae7095fe92f6d18d74a66
+fig1_crosstabs.csv	read by eye from PDF page 31 (Figure 1, rendered at 220 dpi) of the saved NBER PDF, sha256 fdc4c2d4c17d2d140dc24685201b242ee1133be3fa13abf56575b5a330de4176	2026-12-18	1618	2675e891502320b5d8ce21dcb8ece27d9918c44cfd62cde15f568f9fbe8121e6

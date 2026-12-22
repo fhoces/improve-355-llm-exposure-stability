@@ -1,0 +1,26 @@
+(a) O*NET 30.0 task count: ours 18797, paper 18,797 (Table 1 note, PDF page 29): MATCH
+    occupations in the task file: 923; tasks with an importance rating: 17951
+(b) original GPT-4 mean E1 over 923 occupations, occ_level.csv dv_rating_alpha as published: ours 0.1418, paper 0.14 (Table 2 Panel C, PDF page 30): MATCH (rounds)
+(b) original GPT-4 mean E1 over 923 occupations, full_labelset.tsv, core tasks counted twice: ours 0.1418, paper 0.14 (Table 2 Panel C, PDF page 30): MATCH (rounds)
+(b) original GPT-4 mean E1 over 923 occupations, full_labelset.tsv, unweighted: ours 0.1403, paper 0.14 (Table 2 Panel C, PDF page 30): MATCH (rounds)
+    occ_level.csv equals the core-twice mean of the task labels: largest gap 1.11e-16 over 923 occupations
+    the public Eloundou task file covers 19265 tasks of an earlier O*NET release; the paper's three new models rated the 18,797 of O*NET 30.0
+    04_scores.py --gpt4 occ_level: 0.1418 over 923 occupations
+    04_scores.py --gpt4 full_labelset --weight unweighted: 0.1403 over 923 occupations, paper 0.14: MATCH (rounds)
+    04_scores.py --gpt4 full_labelset --weight core2: 0.1418 over 923 occupations, paper 0.14: MATCH (rounds)
+(c) A ChatGPT-5 vs Gemini 2.5: cells sum to 18797, paper 18,797: MATCH
+(c) B ChatGPT-5 vs Claude 4.5: cells sum to 18797, paper 18,797: MATCH
+(c) C Gemini 2.5 vs Claude 4.5: cells sum to 18797, paper 18,797: MATCH
+    marginals of Gemini 2.5 (E0, E1, E2) in its two panels: (10510, 2793, 5494) and (10510, 2793, 5494): EQUAL
+    marginals of ChatGPT-5 (E0, E1, E2) in its two panels: (9419, 5816, 3562) and (9419, 5816, 3562): EQUAL
+    marginals of Claude 4.5 (E0, E1, E2) in its two panels: (7866, 10040, 891) and (7866, 10040, 891): EQUAL
+(c) Table 1, A ChatGPT-5 vs Gemini 2.5: agreement ours 72.96 paper 73.0: MATCH (rounds); kappa ours 0.5628 paper 0.56: MATCH (rounds)
+(c) Table 1, B ChatGPT-5 vs Claude 4.5: agreement ours 70.09 paper 70.0: MISS at the printed digit; kappa ours 0.5144 paper 0.51: MATCH (rounds)
+(c) Table 1, C Gemini 2.5 vs Claude 4.5: agreement ours 56.90 paper 56.9: MATCH (rounds); kappa ours 0.3594 paper 0.36: MATCH (rounds)
+(d) diagnostic only, task-level E1 share from the Figure 1 marginals, beside the printed occupation mean of Panel C:
+    Gemini 2.5: task share 0.1486; Panel C occupation mean 0.14
+    ChatGPT-5: task share 0.3094; Panel C occupation mean 0.3
+    Claude 4.5: task share 0.5341; Panel C occupation mean 0.51
+    max/min of the three task shares: 3.595 (Panel C ratio 3.6 is on occupation means; this is not the main output)
+(e) text, PDF page 13: 'Gemini assigns E0 to 3,073 tasks that Claude rates as at least E1': Figure 1 panel C gives 3073
+    text, PDF page 13: '2,378 tasks rated E2 by Gemini but E1 by ChatGPT-5': Figure 1 panel A, Gemini E2 and ChatGPT-5 E1 = 2632; Gemini E2 and ChatGPT-5 E2 = 2378

@@ -1,0 +1,3 @@
+PASTE HERE the prompt of Data Appendix B of the paper (PDF pages 44 to 46), with {MODEL_FAMILY} where the paper prints the name of the
+model family. The text is the authors' and is not copied in this repository. The file used by the census project has 926 words; its sha256 is
+10764aa02e6335f7ce6abb9739d02e2f7ca4a08ed98b956164b522d11052f8ae

@@ -1,0 +1,9 @@
+__pycache__/
+*.pdf
+*.zip
+*.csv
+!improved/inputs/fig1_crosstabs.csv
+!improved/out/panel_c_*.csv
+improved/inputs/*.txt
+improved/inputs/full_labelset.tsv
+improved/test/files/

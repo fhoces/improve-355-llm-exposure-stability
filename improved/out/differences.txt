@@ -1,0 +1,44 @@
+Differences inside the paper (NBER Working Paper 35110, April 2026), found while writing the code.
+Page numbers are PDF pages. The printed page number is one lower.
+
+On or next to the main output
+1. Table 1 (page 29) against Figure 1 (page 31), ChatGPT-5 and Claude 4.5. The Figure 1 counts give agreement of
+   13,174 of 18,797 = 70.09 percent, which rounds to 70.1. Table 1 prints 70.0. Kappa from the same counts, 0.514,
+   rounds to the printed 0.51. The other two pairs match at the printed digits.
+2. Text (page 13) against Figure 1, panel A. The text says "2,378 tasks rated E2 by Gemini but E1 by ChatGPT-5". In the
+   figure 2,378 is the cell where both models rate E2. The cell the text describes holds 2,632. The text's other count,
+   3,073 tasks that Gemini rates E0 and Claude at least E1, matches panel C (2,728 + 345).
+3. Figure 1 note. It says rows are the first annotator. The drawn rows are the second one named.
+4. Table 2 note (page 30). It says Panel C reports "mean composite exposure". The row is labelled "Mean E1", and the text
+   (page 13) calls it E1.
+5. The prompt (pages 44 to 46) offers four labels, E0 to E3. The design (page 10) and all tables use three.
+
+In the employment results
+6. Gemini's individual-level standard error is 0.0011 in the text (page 14) and 0.0028 in Table 2 (page 30).
+7. County sample. The text (page 11) and equation 4 (page 12) use 4,825 county-year cells. Table 2, Panel B has 4,104,098
+   county-year-occupation cells.
+8. County dependent variable. Employment rate (page 12), binary employment indicator (Table 2 note, page 30), log
+   employment count (Figure A2 note, page 41).
+9. Standard errors. Clustered by occupation (page 11), robust (Table 2 note, page 30), clustered by state (Figure 2 note,
+   page 32).
+10. Event-study base year. 2022 in equation 5 (page 12), 2021 in the Figure 2 note (page 32) and the text (page 15).
+
+In the appendix
+11. Table A3, Panel C (page 36) is described as the share of tasks labelled E1 or E2. For the three new models the printed
+   means are close to E1 plus half of E2 instead. This compares task shares from Figure 1 with means over occupations, so
+   it is a sign and not a proof. For the original GPT-4 the printed mean does fit E1 plus E2.
+
+                 printed   E1 + E2   E1 + half of E2   source of the two shares
+   ChatGPT-4     0.55      0.548     0.345             occupation means, occ_level.csv of Eloundou et al.
+   ChatGPT-5     0.40      0.499     0.404             tasks, Figure 1
+   Gemini 2.5    0.29      0.441     0.295             tasks, Figure 1
+   Claude 4.5    0.54      0.582     0.558             tasks, Figure 1
+
+12. The text places the derivation of the bias in Appendix A. It is in Appendix C (page 47).
+
+About the public Eloundou et al. files (the paper does not say which file it used for the original GPT-4 column)
+13. The paper describes core-weighted averages that use O*NET importance ratings (page 11). The public occupation file
+   (occ_level.csv) is the mean of its task labels with core tasks counted twice, exactly, for all 923 occupations. This
+   file and the unweighted mean of the task labels both round to the printed 0.14.
+14. The public task labels cover 19,265 tasks of an earlier O*NET release. The three new models rated the 18,797 tasks of
+   O*NET 30.0 (page 10).

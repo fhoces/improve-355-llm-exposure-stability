@@ -1,0 +1,47 @@
+# MADE UP, FOR EXECUTION ONLY: passed or failed per check, no numbers
+passed	02 writes one request per task
+passed	02 fills the model slot everywhere
+passed	02 task-block switch drops the occupation line
+passed	03 parses labels (an echoed label line included), E3 switch e2
+passed	03 parses labels (an echoed label line included), E3 switch e0
+passed	03 parses labels (an echoed label line included), E3 switch drop
+passed	03 lists the ambiguous reply apart and gives it no label
+passed	03 ambiguous switch 'first' keeps the first label
+passed	03 lists the unparsed reply
+passed	04 means equal the independent computation, weight unweighted
+passed	04 ratio is max over min, weight unweighted
+passed	04 means equal the independent computation, weight core2
+passed	04 ratio is max over min, weight core2
+passed	04 means equal the independent computation, weight importance
+passed	04 ratio is max over min, weight importance
+passed	04 occupation-set switch keeps only the listed occupations
+passed	04 employment-weighted mean
+passed	05 pair mode equals counts mode
+passed	05 identical labels give agreement 100 and kappa 1
+passed	06 eq3 runs and the planted effect lies in its 95 percent interval
+passed	06 eq3 sign of the planted effect recovered
+passed	06 eq3 robust runs
+passed	06 eq3 weighted runs
+passed	06 eq5 base 2022 runs
+passed	06 eq5 base 2022: base year omitted
+passed	06 eq5 base 2022: post-period coefficients below the pre-period ones (planted drop)
+passed	06 eq5 base 2021 runs
+passed	06 eq5 base 2021: base year omitted
+passed	06 eq5 base 2021: post-period coefficients below the pre-period ones (planted drop)
+passed	06 eq4 county-year runs
+passed	06 eq4 county-year-occupation runs
+passed	06 eq3 equals a dummy-variable regression, weighted=False, se=cluster: coefficient
+passed	06 eq3 equals a dummy-variable regression, weighted=False, se=cluster: standard error
+passed	06 eq3 equals a dummy-variable regression, weighted=False, se=robust: coefficient
+passed	06 eq3 equals a dummy-variable regression, weighted=False, se=robust: standard error
+passed	06 eq3 equals a dummy-variable regression, weighted=True, se=cluster: coefficient
+passed	06 eq3 equals a dummy-variable regression, weighted=True, se=cluster: standard error
+passed	06 eq3 equals a dummy-variable regression, weighted=True, se=robust: coefficient
+passed	06 eq3 equals a dummy-variable regression, weighted=True, se=robust: standard error
+passed	06 eq4 county-year equals a dummy-variable regression with one exposure per county
+passed	06 eq4 county exposure over pre-period years runs
+passed	06 eq4 employment rate counts persons with no occupation
+passed	06 refuses --weights with eq4 instead of ignoring it
+passed	06 runs through a crosswalk with equal weights within a census code
+passed	06 averages O*NET-SOC scores to 6 digits for a 6-digit crosswalk
+summary	45 of 45 passed

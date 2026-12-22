@@ -1,0 +1,28 @@
+panel,row_model,col_model,row_label,col_label,count
+A ChatGPT-5 vs Gemini 2.5,Gemini 2.5,ChatGPT-5,E2,E0,484
+A ChatGPT-5 vs Gemini 2.5,Gemini 2.5,ChatGPT-5,E2,E1,2632
+A ChatGPT-5 vs Gemini 2.5,Gemini 2.5,ChatGPT-5,E2,E2,2378
+A ChatGPT-5 vs Gemini 2.5,Gemini 2.5,ChatGPT-5,E1,E0,54
+A ChatGPT-5 vs Gemini 2.5,Gemini 2.5,ChatGPT-5,E1,E1,2455
+A ChatGPT-5 vs Gemini 2.5,Gemini 2.5,ChatGPT-5,E1,E2,284
+A ChatGPT-5 vs Gemini 2.5,Gemini 2.5,ChatGPT-5,E0,E0,8881
+A ChatGPT-5 vs Gemini 2.5,Gemini 2.5,ChatGPT-5,E0,E1,729
+A ChatGPT-5 vs Gemini 2.5,Gemini 2.5,ChatGPT-5,E0,E2,900
+B ChatGPT-5 vs Claude 4.5,Claude 4.5,ChatGPT-5,E2,E0,315
+B ChatGPT-5 vs Claude 4.5,Claude 4.5,ChatGPT-5,E2,E1,110
+B ChatGPT-5 vs Claude 4.5,Claude 4.5,ChatGPT-5,E2,E2,466
+B ChatGPT-5 vs Claude 4.5,Claude 4.5,ChatGPT-5,E1,E0,1874
+B ChatGPT-5 vs Claude 4.5,Claude 4.5,ChatGPT-5,E1,E1,5478
+B ChatGPT-5 vs Claude 4.5,Claude 4.5,ChatGPT-5,E1,E2,2688
+B ChatGPT-5 vs Claude 4.5,Claude 4.5,ChatGPT-5,E0,E0,7230
+B ChatGPT-5 vs Claude 4.5,Claude 4.5,ChatGPT-5,E0,E1,228
+B ChatGPT-5 vs Claude 4.5,Claude 4.5,ChatGPT-5,E0,E2,408
+C Gemini 2.5 vs Claude 4.5,Claude 4.5,Gemini 2.5,E2,E0,345
+C Gemini 2.5 vs Claude 4.5,Claude 4.5,Gemini 2.5,E2,E1,12
+C Gemini 2.5 vs Claude 4.5,Claude 4.5,Gemini 2.5,E2,E2,534
+C Gemini 2.5 vs Claude 4.5,Claude 4.5,Gemini 2.5,E1,E0,2728
+C Gemini 2.5 vs Claude 4.5,Claude 4.5,Gemini 2.5,E1,E1,2725
+C Gemini 2.5 vs Claude 4.5,Claude 4.5,Gemini 2.5,E1,E2,4587
+C Gemini 2.5 vs Claude 4.5,Claude 4.5,Gemini 2.5,E0,E0,7437
+C Gemini 2.5 vs Claude 4.5,Claude 4.5,Gemini 2.5,E0,E1,56
+C Gemini 2.5 vs Claude 4.5,Claude 4.5,Gemini 2.5,E0,E2,373
