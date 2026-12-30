@@ -5,8 +5,8 @@
 | Study | How (un)Stable Are LLM Occupational Exposure Scores? Evidence from Multi-Model Replication |
 | Authors | Michelle Yin, Hoa Vu and Claudia Persico, 2026 |
 | Version used | NBER Working Paper 35110, April 2026, https://doi.org/10.3386/w35110 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run to the main output; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project, not run to the main output; mark "our code" |
 | Date | 18 December 2026 (searches, code, checks); 21 December 2026 (second check, three corrections, this report) |
 | Done by | Claude Opus 5.5 (searches, plan, code and checks) and Claude Opus 5.6 (second check, corrections, report), under the census project's improvement protocol |
 | Cost | 10.97 dollars at API list prices: 9.55 for the plan, code and checks of 18 December and 1.42 for the second check. The estimate before the work was 3 to 8 dollars |
@@ -15,7 +15,7 @@
 The paper asks three language models to rate the same 18,797 work tasks for exposure to AI, and compares them with the
 original GPT-4 ratings. Mean exposure ranges from 0.14 to 0.51 across occupations, a 3.6-fold gap (Table 2, Panel C).
 The authors published no code and no ratings. This work adds code for every step behind Table 2, which moves the
-study from 3 to 4 of 7: code now exists, but the 3.6 cannot be computed without the authors' three sets of ratings.
+study from 2 to 3 of 6: code now exists, but the 3.6 cannot be computed without the authors' three sets of ratings.
 
 ## 2. What the authors published
 The paper only. It has no data or code availability statement. Places searched on 18 December 2026:
